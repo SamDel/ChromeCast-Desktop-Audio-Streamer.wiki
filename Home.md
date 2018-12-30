@@ -60,7 +60,7 @@ The default value of the lag slider.
 * Make sure your desktop plays music.
 * Try switching the recording device.
 * Try switching the IP address.
-* Check if the firewall is not blocking incoming connections for 'ChromeCast.Desktop.AdioStreamer'.
+* Check if the firewall is not blocking incoming connections for 'ChromeCast.Desktop.AudioStreamer'.
 
 
 ## Roadmap
@@ -69,5 +69,5 @@ Current status of this project: Stable, there's no active development but issues
 Things that can be done:
 * Keep a list of known devices.
 * Support multiple stream formats (for bandwidth reasons). Now it's only possible to change the stream format/quality by changing the settings of your sound device.
-* Put the Chromcast communication code in a separate library so it can be reused.
+* Put the Chromecast communication code in a separate library so it can be reused.
 
