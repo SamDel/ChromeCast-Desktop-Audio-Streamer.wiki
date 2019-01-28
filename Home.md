@@ -5,6 +5,17 @@ You can use this tool to stream the captured audio of your desktop to Chromecast
 See below for all options, configuration, troubleshooting and the roadmap. If you have issues then please log them [here](https://github.com/SamDel/ChromeCast-Desktop-Audio-Streamer/issues).
 
 
+## Troubleshooting
+### Chromecast devices are not found
+* You can add your Chromecast devices in the config file.
+
+### Chromecast device doesn't start streaming
+* Make sure your desktop plays music.
+* Try switching the recording device.
+* Try switching the IP address.
+* Check if the firewall is not blocking incoming connections for 'ChromeCast.Desktop.AudioStreamer'.
+
+
 ## Options
 **IP4 address used:**
 This is a dropdown with the local IP addresses. The one that's used for streaming is selected. You can try to change the IP address when things are not working. 
@@ -42,24 +53,5 @@ In the install folder (e.g. `C:\Program Files (x86)\Desktop Audio Streamer\Deskt
 You can add your Chromecast devices here (sometimes they are not automatically discovered). 
 The format is: `<ip-1>,<DeviceName1>;<ip-2>,<DeviceName2>` etc.
 
-**ShowLog (true or false):**
-If true you get a log tab, where you can monitor the messages send from and to the Chromecast devices. You can use it for troubleshooting.
-
-## Troubleshooting
-### Chromecast devices are not found
-* You can add your Chromecast devices in the config file.
-
-### Chromecast device doesn't start streaming
-* Make sure your desktop plays music.
-* Try switching the recording device.
-* Try switching the IP address.
-* Check if the firewall is not blocking incoming connections for 'ChromeCast.Desktop.AudioStreamer'.
-
-
 ## Roadmap
 Current status of this project: Stable, there's no active development but issues are resolved.
-
-Things that can be done:
-* Support multiple stream formats (for bandwidth reasons). Now it's only possible to change the stream format/quality by changing the settings of your sound device.
-* Put the Chromecast communication code in a separate library so it can be reused.
-
