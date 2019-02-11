@@ -15,6 +15,8 @@ See below for all options, configuration, troubleshooting and the roadmap. If yo
 * Try switching the IP address.
 * Check if the firewall is not blocking incoming connections for 'ChromeCast.Desktop.AudioStreamer'.
 
+### Dropouts / gaps when streaming
+* Try changing the stream format. Most likely the dropouts are caused by the network load. Streaming in Wav takes a lot of bandwidth, streaming in Mp3 128 kbps takes very little bandwidth.
 
 ## Options
 **IP4 address used:**
