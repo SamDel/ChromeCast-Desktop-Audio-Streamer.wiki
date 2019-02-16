@@ -1,6 +1,10 @@
 # Welcome to the ChromeCast-Desktop-Audio-Streamer wiki!
 
-You can use this tool to stream the captured audio of your desktop to Chromecast devices. Chromecast devices are discovered at start-up and listed in the Devices box. To start streaming you can press a play button. Volume can be adjusted per device in the Devices box, or for all devices in the 'Volume all devices' box. When streaming you can mute the audio of your desktop if you like. 
+You can use this tool to stream the captured audio of your desktop to Chromecast devices. 
+
+Chromecast devices are discovered at start-up and listed in the Devices box. To start streaming you can press a play button. Volume can be adjusted per device in the Devices box, or for all devices in the 'Volume all devices' box. When streaming you can mute the audio of your desktop if you like. 
+
+You can create groups in the Google Home app and use them in this application to play devices synchronized.
 
 See below for all options, configuration, troubleshooting and the roadmap. If you have issues then please log them [here](https://github.com/SamDel/ChromeCast-Desktop-Audio-Streamer/issues).
 
@@ -27,6 +31,9 @@ When your desktop changes from e.g. a network cable to a WIFI connection this li
 **Recording device:**
 You can change the device from which the audio is captured.
 
+**Stream format**
+You can change the audio format used for streaming. Mp3 320 kbps is default. Wav is lossless but takes a lot of network bandwidth. Mp3 128 kbps takes the least network bandwidth.
+
 **Use Keyboard shortcuts: Up = Ctrl+Alt+U; Down = Ctrl+Alt+D; (Un)Mute = Ctrl+Alt+M:**
 When checked you can use the keyboard shortcuts to change the volume of all devices.
 
@@ -41,6 +48,9 @@ When the stream is stopped an attempt is made to restart the stream.
 
 **Show lag control (experimental):**
 If checked the lag-control box is visible in the UI. You can experiment to reduce lag, but the sound quality is degraded!
+
+**Log device communication**
+If checked the log tab is visible. You can post the content to help development in situations where the application doesn't work as expected.
 
 **Scan again for devices**
 If you turned a Chromecast device on after you started this tool, you can use this button to add it to the Devices box.
