@@ -21,7 +21,6 @@ See below for all options, configuration, troubleshooting and the roadmap. If yo
 
 ### Dropouts / gaps when streaming
 * Try changing the stream format. Most likely the dropouts are caused by the network load. Streaming in Wav takes a lot of bandwidth, streaming in Mp3 128 kbps takes very little bandwidth.
-* Virtual Audio Cable (a virtual audio device) is causing drop-outs in at least one case, [see this comment](https://github.com/SamDel/ChromeCast-Desktop-Audio-Streamer/issues/29#issuecomment-471541355).
 
 ## Options[](#options)
 **IP4 address used:**
