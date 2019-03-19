@@ -34,6 +34,15 @@ You can change the device from which the audio is captured.
 **Stream format**
 You can change the audio format used for streaming. Mp3 320 kbps is default. Wav is lossless but takes a lot of network bandwidth. Mp3 128 kbps takes the least network bandwidth.
 
+**Language**
+The user interface language.
+
+**Filter devices**
+You can choose if devices and/or groups are shown in the devices box.
+
+**Device buffer**
+You can add an extra audio buffer on the device. The lag between the desktop and the device increases but the connection gets more stable.
+
 **Use Keyboard shortcuts: Up = Ctrl+Alt+U; Down = Ctrl+Alt+D; (Un)Mute = Ctrl+Alt+M:**
 When checked you can use the keyboard shortcuts to change the volume of all devices.
 
@@ -42,6 +51,9 @@ If unchecked the window is hidden at start-up, you can show the window by clicki
 
 **Automatically start devices at startup:**
 If checked then streaming to a device starts automatically after it's added to the Devices box.
+
+**Automatically start last used devices and groups at startup**
+The same as 'Automatically start devices at startup', but only the devices that were playing when the application closed are started.
 
 **Automatically restart when the stream is closed:**
 When the stream is stopped an attempt is made to restart the stream.
