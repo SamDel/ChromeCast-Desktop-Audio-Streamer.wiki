@@ -2,7 +2,7 @@
 
 You can use this tool to stream the captured audio of your desktop to Chromecast devices. 
 
-Chromecast devices are discovered at start-up and listed in the Devices box. To start streaming you can press a play button. Volume can be adjusted per device in the Devices box, or for all devices in the 'Volume all devices' box. When streaming you can mute the audio of your desktop if you like. 
+Chromecast devices are discovered at start-up and listed in the Devices box. To start streaming you can press a play button. Volume can be adjusted per device in the Devices box, or for all devices in the 'Volume all devices' box. When streaming you can mute the audio on your desktop if you like. 
 
 You can create groups in the Google Home app and use them in this application to play devices synchronized.
 
