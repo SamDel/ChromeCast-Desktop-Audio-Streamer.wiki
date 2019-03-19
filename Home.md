@@ -23,51 +23,51 @@ See below for all options, configuration, troubleshooting and the roadmap. If yo
 * Try changing the stream format. Most likely the dropouts are caused by the network load. Streaming in Wav takes a lot of bandwidth, streaming in Mp3 128 kbps takes very little bandwidth.
 
 ## Options[](#options)
-**IP4 address used:**
+* **IP4 address used:**
 This is a dropdown with the local IP addresses. The one that's used for streaming is selected. You can try to change the IP address when things are not working. 
 
 When your desktop changes from e.g. a network cable to a WIFI connection this list is updated with the new IP addresses. When the current IP address is not available anymore the tool tries to automatically use the new IP address.
 
-**Recording device:**
+* **Recording device:**
 You can change the device from which the audio is captured.
 
-**Stream format**
+* **Stream format**
 You can change the audio format used for streaming. Mp3 320 kbps is default. Wav is lossless but takes a lot of network bandwidth. Mp3 128 kbps takes the least network bandwidth.
 
-**Language**
+* **Language**
 The user interface language.
 
-**Filter devices**
+* **Filter devices**
 You can choose if devices and/or groups are shown in the devices box.
 
-**Device buffer**
+* **Device buffer**
 You can add an extra audio buffer on the device. The lag between the desktop and the device increases but the connection gets more stable.
 
-**Use Keyboard shortcuts: Up = Ctrl+Alt+U; Down = Ctrl+Alt+D; (Un)Mute = Ctrl+Alt+M:**
+* **Use Keyboard shortcuts: Up = Ctrl+Alt+U; Down = Ctrl+Alt+D; (Un)Mute = Ctrl+Alt+M:**
 When checked you can use the keyboard shortcuts to change the volume of all devices.
 
-**Show window at startup:**
+* **Show window at startup:**
 If unchecked the window is hidden at start-up, you can show the window by clicking the tray icon.
 
-**Automatically start devices at startup:**
+* **Automatically start devices at startup:**
 If checked then streaming to a device starts automatically after it's added to the Devices box.
 
-**Automatically start last used devices and groups at startup**
+* **Automatically start last used devices and groups at startup**
 The same as 'Automatically start devices at startup', but only the devices that were playing when the application closed are started.
 
-**Automatically restart when the stream is closed:**
+* **Automatically restart when the stream is closed:**
 When the stream is stopped an attempt is made to restart the stream.
 
-**Show lag control (experimental):**
+* **Show lag control (experimental):**
 If checked the lag-control box is visible in the UI. You can experiment to reduce lag, but the sound quality is degraded!
 
-**Log device communication**
+* **Log device communication**
 If checked the log tab is visible. You can post the content to help development in situations where the application doesn't work as expected.
 
-**Scan again for devices**
+* **Scan again for devices**
 If you turned a Chromecast device on after you started this tool, you can use this button to add it to the Devices box.
 
-**Reset Settings**
+* **Reset Settings**
 Reset the settings to their default values. Known devices that don't exist anymore are removed.
 
 ## Configuration
