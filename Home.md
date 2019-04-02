@@ -58,9 +58,6 @@ The same as 'Automatically start devices at startup', but only the devices that 
 * **Automatically restart when the stream is closed:**
 When the stream is stopped an attempt is made to restart the stream.
 
-* **Show lag control (experimental):**
-If checked the lag-control box is visible in the UI. You can experiment to reduce lag, but the sound quality is degraded!
-
 * **Log device communication**
 If checked the log tab is visible. You can post the content to help development in situations where the application doesn't work as expected.
 
@@ -76,6 +73,10 @@ In the install folder (e.g. `C:\Program Files (x86)\Desktop Audio Streamer\Deskt
 **IpAddressesDevices:**
 You can add your Chromecast devices here (sometimes they are not automatically discovered). 
 The format is: `<ip-1>,<DeviceName1>;<ip-2>,<DeviceName2>` etc.
+
+**ShowLagControl (experimental):**
+If true the lag-control box is visible in the UI. You can experiment to reduce lag, but the sound quality is degraded!
+
 
 ## Roadmap
 Current status of this project: Stable, there's no active development but issues are resolved.
