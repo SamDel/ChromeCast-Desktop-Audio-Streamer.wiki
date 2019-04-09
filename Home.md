@@ -12,6 +12,7 @@ See below for all options, configuration, troubleshooting and the roadmap. If yo
 ## Troubleshooting
 ### Chromecast devices are not found
 * You can add your Chromecast devices in the config file.
+* Turn off the firewall temporary to check if it's blocking the discovery packages.
 
 ### Chromecast device doesn't start streaming
 * Make sure your desktop plays music.
