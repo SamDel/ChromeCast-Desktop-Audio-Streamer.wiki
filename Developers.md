@@ -6,13 +6,6 @@ To get this project to work in Visual Studio (the packages don't install correct
 - Open solution file
 - Go to: Visual Studio - Tools - NuGet Package Manager - Package Manager Console
 
-- Reinstall packages manually, one by one:
+- Reinstall packages manually:
 ```
-Update-Package -reinstall Unity
-Update-Package -reinstall Zeroconf
-Update-Package -reinstall Google.ProtocolBuffers
-Update-Package -reinstall System.Reactive.Core
-Update-Package -reinstall System.Reactive.Linq
-Update-Package -reinstall System.Reactive.PlatformServices
-Update-Package -reinstall System.Reactive.Windows.Threading
-```
+Update-Package -reinstall```
