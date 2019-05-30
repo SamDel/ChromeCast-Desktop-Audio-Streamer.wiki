@@ -8,4 +8,5 @@ To get this project to work in Visual Studio (the packages don't install correct
 
 - Reinstall packages manually:
 ```
-Update-Package -reinstall```
+Update-Package -reinstall
+```
