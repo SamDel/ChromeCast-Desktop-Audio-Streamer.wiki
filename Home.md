@@ -68,6 +68,20 @@ If you turned a Chromecast device on after you started this tool, you can use th
 * **Reset Settings**
 Reset the settings to their default values. Known devices that don't exist anymore are removed.
 
+## Rest API
+The application has a Rest API with the following options (see [this issue](https://github.com/SamDel/ChromeCast-Desktop-Audio-Streamer/issues/61) for more information):
+```
+* http://<ip>:27272/list - list of all devices
+* http://<ip>:27272/togglemute - for all devices
+* http://<ip>:27272/togglemute/<device name>
+* http://<ip>:27272/volume/<device name>/<level> - level between 0 and 100
+* http://<ip>:27272/stop - for all devices
+* http://<ip>:27272/stop/<device name>
+* http://<ip>:27272/start - for all devices
+* http://<ip>:27272/start/<device name>
+* http://<ip>:27272/restartrecording
+```
+
 ## Configuration
 In the install folder (e.g. `C:\Program Files (x86)\Desktop Audio Streamer\Desktop Audio Streamer`) there's a config file `ChromeCast.Desktop.AudioStreamer.exe.config` where you can change the configuration:
 
