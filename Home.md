@@ -71,7 +71,7 @@ If you turned a Chromecast device on after you started this tool, you can use th
 Reset the settings to their default values. Known devices that don't exist anymore are removed.
 
 ## Rest API
-The application has a Rest API with the following options (see [this issue](https://github.com/SamDel/ChromeCast-Desktop-Audio-Streamer/issues/61) for more information):
+The application has a Rest API with the following options, all GET (see [this issue](https://github.com/SamDel/ChromeCast-Desktop-Audio-Streamer/issues/61) for more information):
 ```
 * http://<ip>:27272/list - list of all devices
 * http://<ip>:27272/togglemute - for all devices
