@@ -14,7 +14,7 @@ See below for all options, configuration, troubleshooting and the roadmap. If yo
 * You can add your Chromecast devices in the [config file](https://github.com/SamDel/ChromeCast-Desktop-Audio-Streamer/wiki#configuration).
 * Turn off the firewall temporary to check if it's blocking the discovery packages.
 * Check if the router isn't blocking discovery packages. UPnp (or MDNS, or multicast, or IGMP) should be enabled.
-* Try switching from wifi to ethernet.
+* Check your network setup. Try switching from wifi to ethernet.
 
 ### Chromecast device doesn't start streaming
 * Make sure your desktop plays music.
