@@ -50,7 +50,7 @@ You can add an extra audio buffer on the device. The lag between the desktop and
 When checked you can use the keyboard shortcuts to change the volume of all devices.
 
 * **Show window at startup:**
-If unchecked the window is hidden at start-up, you can show the window by clicking the tray icon.
+If unchecked the window is hidden at start-up, you can show/hide the window by clicking the tray icon.
 
 * **Automatically start devices at startup:**
 If checked then streaming to a device starts automatically after it's added to the Devices box.
