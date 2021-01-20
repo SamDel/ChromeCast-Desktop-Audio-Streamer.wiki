@@ -45,6 +45,15 @@ You can choose if devices and/or groups are shown in the devices box.
 
 * **Device buffer**
 You can add an extra audio buffer on the device. The lag between the desktop and the device increases but the connection gets more stable.
+```
+Not all home setup are stable on the default device buffer settings. Please set it to a setting where your speakers produce the appropriate delay:
+
+- When streaming in wav format: < 5 seconds
+- When streaming in mp3 320 format: < 10 seconds
+- When streaming in mp3 128 format: > 20 seconds
+
+Post a message in discussions if you still have a problem.
+```
 
 * **Use Keyboard shortcuts: Up = Ctrl+Alt+U; Down = Ctrl+Alt+D; (Un)Mute = Ctrl+Alt+M:**
 When checked you can use the keyboard shortcuts to change the volume of all devices.
