@@ -101,6 +101,10 @@ In the install folder (e.g. `C:\Program Files (x86)\Desktop Audio Streamer\Deskt
 You can add your Chromecast devices here (sometimes they are not automatically discovered). 
 The format is: `<add key="IpAddressesDevices" value="192.168.0.1,DeviceName1;192.168.0.2,DeviceName2" />` etc.
 
+**IgnoreIpAddressesDevices:**
+You can add Chromecast devices that should be ignored by DAS here. 
+The format is: `<add key="IgnoreIpAddressesDevices" value="192.168.0.1;192.168.0.2" />` etc.
+
 **ShowLagControl (experimental):**
 If true the lag-control box is visible in the UI. You can experiment to reduce lag, but the sound quality is degraded!
 
