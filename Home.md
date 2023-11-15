@@ -25,6 +25,13 @@ See below for all options, configuration, troubleshooting and the roadmap. If yo
 ### Dropouts / gaps when streaming
 * Try changing the stream format. Most likely the dropouts are caused by the network load. Streaming in Wav takes a lot of bandwidth, streaming in Mp3 128 kbps takes very little bandwidth.
 
+
+### Error when running the installer: 'This advertised application will not be installed ...'
+* Try installing from a command prompt: 
+```
+msiexec /i Setup.msi /qb
+```
+
 ## Options[](#options)
 * **IP4 address used:**
 This is a dropdown with the local IP addresses. The one that's used for streaming is selected. You can try to change the IP address when things are not working. 
