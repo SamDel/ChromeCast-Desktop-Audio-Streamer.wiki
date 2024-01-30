@@ -32,6 +32,10 @@ See below for all options, configuration, troubleshooting and the roadmap. If yo
 msiexec /i Setup.msi /qb
 ```
 
+### Problems when using VPN
+Please read [this thread](https://github.com/SamDel/ChromeCast-Desktop-Audio-Streamer/issues/156) on how to white-list IP addresses.
+
+
 ## Options[](#options)
 * **IP4 address used:**
 This is a dropdown with the local IP addresses. The one that's used for streaming is selected. You can try to change the IP address when things are not working. 
