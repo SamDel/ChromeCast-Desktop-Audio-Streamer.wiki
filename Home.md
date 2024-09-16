@@ -106,7 +106,7 @@ The application has a Rest API with the following options, all GET (see [this is
 ```
 
 ## Configuration
-In the install folder (e.g. `C:\Program Files (x86)\Desktop Audio Streamer\Desktop Audio Streamer`) there's a config file `ChromeCast.Desktop.AudioStreamer.exe.config` where you can change the configuration:
+In the install folder (e.g. `C:\Program Files (x86)\Desktop Audio Streamer\Desktop Audio Streamer`) there's a config file `ChromeCast.Desktop.AudioStreamer.dll.config` where you can change the configuration:
 
 **IpAddressesDevices:**
 You can add your Chromecast devices here (sometimes they are not automatically discovered). 
